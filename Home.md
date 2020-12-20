@@ -15,7 +15,7 @@ This game is a very fun way to illustrate the algorithms that implemented in the
 The game is very simple and consists of 24 different stages (0-23).\
 At each stage a different graph is loaded with "Pokemon" (orange and green dots) and "Agents" (red dots) on it.\
 The graphical interface allows the Pokemon and agents to be displayed on the graph.\
-The purpose of the game is to use the algorithms from the first part of the project in order to eat as many Pokemon as possible in the allotted time for each stage.\
+The purpose of the game is to use the algorithms from the first part of the project in order to eat as many Pokemon as possible in the allotted time for each stage.
 \
 The Pokemon are divided into two groups:\
 Orange Pokemon - are on a descending side (aka 8 -> 4).\
