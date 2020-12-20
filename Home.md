@@ -57,7 +57,7 @@ The main methods are:\
 `mostValuePok(ArrayList<CL_Pokemon> poks)` : this method is used in init method. The method returns a priority queue of Pokemon sorted by their values.\
 `goodList(List<CL_Pokemon> currentList, dw_graph_algorithms g, CL_Agent currentAgent)` : A private method that gets a list of all the Pokemon on the graph. The method filters Pokemon that are closer to other agents and returns a shortlist of Pokemon available for eating for the current agent.\
 `choosePokemon(List<CL_Pokemon> pokList, dw_graph_algorithms g)` : The method returns the most lucrative Pokemon to start the game next to. The method checks which Pokemon has the most Pokemons closest to it and so the agent will start the game in the best position for him.\
-`getRatio(edge_data e, directed_weighted_graph g, Point3D point)` : Returns the relative position of a point on an edge.\
+`getRatio(edge_data e, directed_weighted_graph g, Point3D point)` : Returns the relative position of a point on an edge.
 
 ### Our score table:
 | **Level** | **Score**      |    **Number of moves**        |
