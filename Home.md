@@ -21,7 +21,7 @@ The Pokemon are divided into two groups:\
 Orange Pokemon - are on a descending side (aka 8 -> 4).\
 Green Pokemon - are on a rising side (aka 2 -> 7).\
 
-![](https://github.com/ItaiLash/ex2/blob/main/docs/Screen%20Shot%202020-12-20%20at%2020.49.48.png =25x25)
+![](https://github.com/ItaiLash/ex2/blob/main/docs/Screen%20Shot%202020-12-20%20at%2020.49.48.png)
 
 ## How to start playing?
 To start playing perform a clone to our repository.
